@@ -12,3 +12,13 @@ frontend/netlify.toml
 
 
 /QAAS advanced features.pdf
+
+# Environment files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Allow safe example files
+!.env.example
+!**/.env.example
